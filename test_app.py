@@ -1,4 +1,4 @@
-from jenkins_assignment.app import add
+from app import add
 
 assert add(10, 20) == 30
 assert add(5, 5) == 10
