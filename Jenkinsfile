@@ -22,7 +22,7 @@ pipeline {
 
         stage('Build') {
             steps {
-                echo 'Building Python Application'
+                echo 'Building Python Application - Version 2'
                 bat 'python --version'
                 bat 'python -m py_compile app.py'
                 bat 'python app.py'
